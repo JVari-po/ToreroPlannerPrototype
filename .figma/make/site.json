@@ -1,0 +1,10 @@
+{
+  "description": "USD students can plan Spring 2027 classes, track degree requirements, resolve schedule conflicts, and register with personalized advisor and AI support.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
